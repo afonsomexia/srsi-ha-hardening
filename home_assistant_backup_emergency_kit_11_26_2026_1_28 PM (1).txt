@@ -1,0 +1,16 @@
+Home Assistant Backup Emergency Kit
+
+This emergency kit contains your backup encryption key. You need this key to be able to restore your Home Assistant backups.
+
+Date: November 26, 2026 at 1:28 PM
+
+Instance:
+Casa
+
+URL:
+http://homeassistant.local
+
+Encryption key:
+U8D4-AUXA-NLYT-JB9I-7RA4-3TYX-MULN
+
+For more information, visit https://www.home-assistant.io/more-info/backup-emergency-kit
